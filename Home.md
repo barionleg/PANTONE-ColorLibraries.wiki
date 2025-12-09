@@ -19,7 +19,7 @@ The official green colour is Pantone 356C, which corresponds fairly accurately t
 
 The official red colour is Pantone 485C, which corresponds fairly accurately to the digital colours: R:220  G:36  B:31  C:8  M:98  Y:100  K:1
 
-<img width="800" height="645" alt="Samisk_flag_info" src="https://github.com/user-attachments/assets/3e63ae51-9439-4e26-a645-74cf76bbfba0" />
+<img width="800" height="645" alt="Samisk_flag_info" src="https://github.com/user-attachments/assets/fa151961-192e-47fb-a8b7-40a80d5405a6" />
 
 
 HARmoNiClick QµAИтØ₽ㅎ Pi qpi ☰ 3.142857142857143  RemembæreЯ: barionleg ComPoSARC Aibolem i.C.
